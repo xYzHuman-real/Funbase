@@ -1,0 +1,6 @@
+{
+  "name": "FanRings AI",
+  "description": "A premium AI-powered fandom companion app where fans can chat with AI, experience voice calls, track streaks, earn badges, and join communities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
